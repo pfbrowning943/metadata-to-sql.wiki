@@ -1,6 +1,6 @@
 #Introduction#
 
-This application aims to import music metadata (MP3, AAC, and anything else supported by jaudiotagger) into a SQL database, and then write any changes made and marked in that database back to the music library.  The idea is to provide an interface through which to update and manage your music library metadata using the power of clever SQL queries, if you're so inclined.
+This application aims to import music metadata (MP3, AAC, and anything else supported by jaudiotagger) into a SQL database, and then write any changes made and marked in that database back to the music library.  The idea is to provide an interface through which to analyze and update the metadata of a large music library using the power of clever SQL queries, if you're so inclined.
 
 The basic functionality works in the general case, but it's still a work-in-progress, as evidenced by the TODO comments throughout the code.
 
