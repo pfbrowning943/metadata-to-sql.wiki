@@ -13,4 +13,4 @@ This application depends on the jaudiotagger library
 1. Import jaudiotagger from https://bitbucket.org/ijabz/jaudiotagger/branch/master.  You might have to locally delete some stuff to get it to compile.  Alternatively you could find and reference the *.jar version of the library.
 
 #Notes#
-The database schema consists of a single non-normalized flat table, where each tag field is represented as a varchar value.  This would normally be terrible database design, but in this instance it makes sense because the intention is to directly model the metadata of a large set of MP3 files, which themselves are non-normalized and made up of all string values.
+The database schema consists of a single non-normalized flat table, where each tag field is represented as a varchar value.  This would be terrible database design in other scenarios, but in this instance it makes sense because the intention is to directly model the metadata of a large set of MP3 files, which themselves are non-normalized and made up of all string values.
